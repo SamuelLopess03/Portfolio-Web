@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samuel | Full Stack Developer & AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio de Samuel, Desenvolvedor Full Stack e Entusiasta em IA."
+    />
+    <meta
+      name="keywords"
+      content="Samuel, Full Stack Developer, AI, Artificial Intelligence, React, Next.js, QA, Portfolio, Node.js, Python, Java, Javascript, Typescript"
+    />
+    <meta name="author" content="Samuel" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://samuel.tech/" />
+    <link rel="icon" href="./assets/favicon.ico" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://samuel.tech/" />
+    <meta
+      property="og:title"
+      content="Samuel | Full Stack Developer & AI Enthusiast"
+    />
+    <meta
+      property="og:description"
+      content="Explore o portfólio de Samuel, focado em desenvolvimento de software robusto e inteligência artificial."
+    />
+    <meta property="og:image" content="./assets/profile.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://samuel.tech/" />
+    <meta
+      property="twitter:title"
+      content="Samuel | Full Stack Developer & AI Enthusiast"
+    />
+    <meta
+      property="twitter:description"
+      content="Explore o portfólio de Samuel, focado em desenvolvimento de software robusto e inteligência artificial."
+    />
+    <meta property="twitter:image" content="./assets/profile.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome for specific brand icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Devicon for technical stack icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Start Body -->
+    <a href="#main-viewport" class="skip-link"> Skip to main content </a>
+    <!-- Dots Background Overlay (Fixed at the very bottom) -->
+    <div class="bg-dots bg-dots-overlay"></div>
+    <!-- Vertical Social Sidebar (Left) -->
+    <aside class="social-sidebar">
+      <!-- Fully Detached & Elongated Vertical Line -->
+      <div class="social-sidebar-line"></div>
+
+      <!-- GitHub -->
+      <a
+        href="https://github.com/SamuelLopess03"
+        class="social-sidebar-link social-sidebar-link--first"
+        title="Github"
+        target="_blank"
+      >
+        <i class="fab fa-github"></i>
+      </a>
+      <!-- LinkedIn -->
+      <a
+        href="https://www.linkedin.com/in/samuellopess03/"
+        class="social-sidebar-link"
+        title="LinkedIn"
+        target="_blank"
+      >
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </aside>
+
+    <!-- Header / Nav -->
+    <header id="main-header" class="nav-header">
+      <!-- Brand / Social Dropdown Trigger -->
+      <div class="nav-dropdown-wrapper">
+        <button
+          id="social-menu-toggle"
+          class="nav-logo-btn"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-controls="social-menu"
+          title="Click to see social links"
+        >
+          <svg
+            class="nav-logo-icon"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 10V3L4 14h7v7l9-11h-7z"
+            ></path>
+          </svg>
+          <span class="nav-logo-text">Samuel</span>
+          <i
+            class="fas fa-chevron-down nav-logo-chevron"
+            id="social-chevron"
+          ></i>
+        </button>
+
+        <!-- Social Dropdown Menu (< 1420px) -->
+        <div id="social-menu" class="nav-dropdown-menu">
+          <div class="nav-dropdown-content">
+            <a
+              href="https://github.com/SamuelLopess03"
+              target="_blank"
+              class="nav-dropdown-item"
+            >
+              <i class="fab fa-github nav-dropdown-icon"></i>
+              <span>Github</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/samuellopess03/"
+              target="_blank"
+              class="nav-dropdown-item"
+            >
+              <i class="fab fa-linkedin-in nav-dropdown-icon"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Theme Toggle + Lang -->
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="nav-theme-btn"
+          aria-label="Toggle dark and light theme"
+        >
+          <!-- Icon swapped by JS -->
+          <i id="theme-icon" class="fas fa-moon nav-theme-icon"></i>
+        </button>
+
+        <!-- Language Dropdown -->
+        <div class="nav-dropdown-wrapper">
+          <button
+            id="lang-toggle"
+            class="nav-lang-btn"
+            aria-label="Select language"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="lang-menu"
+          >
+            <span id="current-lang">EN</span>
+            <i class="fas fa-chevron-down nav-lang-chevron" id="lang-arrow"></i>
+          </button>
+
+          <div
+            id="lang-menu"
+            class="nav-dropdown-menu nav-dropdown-menu--right"
+          >
+            <div class="nav-dropdown-content">
+              <button class="nav-lang-item" data-lang-opt="en">English</button>
+              <button class="nav-lang-item" data-lang-opt="pt">
+                Português
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Background Elements (Geometric) -->
+    <div class="bg-dots bg-dots-overlay"></div>
+    <div class="shape-square-top animate-spin-slow"></div>
+    <div class="shape-square-bottom"></div>
+
+    <!-- Main Content Container (Now a View Holder) -->
+    <main id="main-viewport" class="z-10">
+      <!-- SECTION: HOME (View 1) -->
+      <section id="home" class="app-section home-section section-active">
+        <!-- Quote Box (Decorator) - Static Border (No Hover Effect) -->
+        <div class="quote-box animate-fade-in group">
+          <div class="quote-icon-wrapper">
+            <i class="fas fa-quote-left text-2xl"></i>
+          </div>
+          <p class="quote-text" data-i18n="quote">
+            We can only see a short distance ahead, but we can see plenty there
+            that needs to be done.
+          </p>
+          <div class="quote-footer">
+            <i class="fas fa-quote-right quote-icon-right"></i>
+            <p class="quote-author">- Alan Turing</p>
+          </div>
+        </div>
+
+        <div class="home-hero-container">
+          <!-- Left: Integrated Profile -->
+          <div class="relative group">
+            <!-- Geometric Backdrop -->
+            <div class="profile-decoration-geometric">
+              <svg width="84" height="84" viewBox="0 0 84 84" fill="none">
+                <path
+                  d="M4.5 4.5H80V80"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+            </div>
+
+            <!-- Profile Image Container -->
+            <div class="profile-wrapper group">
+              <!-- Glow -->
+              <div class="profile-glow"></div>
+
+              <!-- Image Circle -->
+              <div class="profile-image-container">
+                <div class="profile-image-inner">
+                  <img
+                    src="./assets/profile.jpg"
+                    alt="Samuel Profile"
+                    class="profile-image"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Text Content -->
+          <div class="home-text-content">
+            <h1 class="home-title">
+              <span data-i18n="intro">Samuel is a</span>
+              <span class="text-accent animate-blink" data-i18n="role1">Full Stack Developer</span>
+              <span data-i18n="and">and</span>
+              <span class="text-accent animate-blink" data-i18n="role2">AI Enthusiast</span>
+            </h1>
+
+            <p class="home-description" data-i18n="description">
+              Combining robust software engineering with the power of artificial
+              intelligence to create innovative solutions.
+            </p>
+
+            <!-- Action Buttons (Refined Alignment & Hover) -->
+            <div class="home-actions">
+              <!-- Download CV -->
+              <a
+                href="./assets/Desenvolvedor-FullStack-Junior.pdf"
+                download="Samuel_CV.pdf"
+                class="btn-action btn-cv"
+                title="Download CV"
+                target="_blank"
+              >
+                <span data-i18n="btn_cv">Download CV</span>
+                <i class="fas fa-download"></i>
+              </a>
+
+              <!-- Email me -->
+              <a
+                href="mailto:samuellopes.tech@gmail.com"
+                class="btn-action btn-email"
+                title="Email Me"
+              >
+                <span data-i18n="btn_email">Email me</span>
+                <i class="fas fa-envelope"></i>
+              </a>
+
+              <!-- Call me -->
+              <a
+                href="https://t.me/+5588981338506"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-call"
+                title="Telegram"
+              >
+                <span data-i18n="btn_call">Call me</span>
+                <i class="fas fa-phone"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="app-section section-hidden works-section">
+        <div class="works-header animate-fade-in-up">
+          <h2 class="works-title">
+            <span class="works-title-slash">/</span>
+            <span data-i18n="nav_works">works</span>
+          </h2>
+          <div class="works-title-underline"></div>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="works-grid">
+          <!-- Project Card 1: EcoRota -->
+          <article id="project-card-ecorota" class="project-card">
+            <!-- Image -->
+            <div class="project-card-image-wrapper">
+              <div class="project-card-overlay"></div>
+              <img
+                src="./assets/Ecorota/home_search_neighborhoods.png"
+                alt="EcoRota Project Screenshot"
+                class="project-card-image"
+              />
+            </div>
+
+            <!-- Content -->
+            <div class="project-card-body">
+              <h3 class="project-card-title" data-i18n="proj1_title">
+                EcoRota
+              </h3>
+              <p class="project-card-description" data-i18n="proj1_desc">
+                Innovative platform for sustainable waste management, connecting
+                citizens to recycling points and urban cleaning services.
+              </p>
+
+              <!-- Tech Stack -->
+              <div class="project-card-tech">
+                <i
+                  class="devicon-react-original project-tech-icon project-tech-icon--react"
+                  title="React"
+                ></i>
+                <i
+                  class="devicon-typescript-plain project-tech-icon project-tech-icon--ts"
+                  title="TypeScript"
+                ></i>
+                <i
+                  class="devicon-nodejs-plain project-tech-icon project-tech-icon--node"
+                  title="Node.js"
+                ></i>
+                <i
+                  class="devicon-docker-plain project-tech-icon project-tech-icon--docker"
+                  title="Docker"
+                ></i>
+                <i
+                  class="devicon-mysql-plain project-tech-icon project-tech-icon--mysql"
+                  title="MySQL"
+                ></i>
+              </div>
+
+              <a
+                href="https://github.com/SamuelLopess03/EcoRota-PI_IV"
+                target="_blank"
+                class="project-card-link"
+              >
+                <span data-i18n="btn_view">View Project</span>
+                <i class="fas fa-external-link-alt project-card-link-icon"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about-me" class="app-section section-hidden about-section">
+        <div class="about-header animate-fade-in-up">
+          <h2 class="about-title">
+            <span class="about-title-slash">/</span>
+            <span data-i18n="nav_about">about-me</span>
+          </h2>
+          <div class="about-title-underline"></div>
+        </div>
+
+        <div class="about-layout">
+          <!-- Left Column: Bio & Info -->
+          <div class="about-column about-column-left animate-fade-in-left delay-100">
+            <h3 class="about-subtitle">
+              <i class="fas fa-user-astronaut about-subtitle-icon"></i>
+              <span data-i18n="about_who_title">Who am I?</span>
+            </h3>
+
+            <div class="about-bio">
+              <p data-i18n="about_intro">
+                I am a passionate software developer with a solid background in
+                Computer Science and hands-on experience in Quality Assurance.
+                My journey is driven by curiosity to understand how things work
+                and to transform that knowledge into real solutions.
+              </p>
+              <p data-i18n="about_desc">
+                I am currently expanding my knowledge in Full Stack Development
+                while actively exploring the advances of Artificial
+                Intelligence. I advocate for clean, sustainable, and
+                user-centered code, building applications that combine
+                functionality with experience. My background in QA strengthens
+                my commitment to reliability, performance, and scalability in
+                building applications.
+              </p>
+            </div>
+
+            <div class="about-experiences">
+              <div class="about-experience-card">
+                <div class="about-experience-icon-wrapper">
+                  <i class="fas fa-code"></i>
+                </div>
+                <div>
+                  <h4
+                    class="about-experience-title"
+                    data-i18n="exp_fullstack_title"
+                  >
+                    Full Stack Developer
+                  </h4>
+                  <p
+                    class="about-experience-text"
+                    data-i18n="exp_fullstack_desc"
+                  >
+                    Building end-to-end web applications with modern
+                    technologies.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-experience-card">
+                <div class="about-experience-icon-wrapper">
+                  <i class="fas fa-brain"></i>
+                </div>
+                <div>
+                  <h4 class="about-experience-title" data-i18n="exp_ai_title">
+                    AI Enthusiast
+                  </h4>
+                  <p class="about-experience-text" data-i18n="exp_ai_desc">
+                    Exploring artificial intelligence and machine learning
+                    applications.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-experience-card">
+                <div class="about-experience-icon-wrapper">
+                  <i class="fas fa-briefcase"></i>
+                </div>
+                <div>
+                  <h4 class="about-experience-title" data-i18n="exp_qa_title">
+                    QA Analyst Experience
+                  </h4>
+                  <p class="about-experience-text" data-i18n="exp_qa_desc">
+                    Experience at
+                    <a
+                      href="https://www.fitbank.com.br/"
+                      target="_blank"
+                      class="about-link"
+                      >Fitbank</a
+                    >
+                    ensuring software quality.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-experience-card">
+                <div class="about-experience-icon-wrapper">
+                  <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <h4 class="about-experience-title" data-i18n="exp_student_title">
+                    Computer Science Student
+                  </h4>
+                  <p class="about-experience-text" data-i18n="exp_student_desc">
+                    Bachelor's degree in Computer Science in progress.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tech Stack -->
+          <div class="about-column about-column-right animate-fade-in-right delay-200">
+            <h3 class="about-subtitle">
+              <i class="fas fa-layer-group about-subtitle-icon"></i>
+              <span data-i18n="about_tech_title">Technologies Used</span>
+            </h3>
+            <p
+              class="about-tech-intro"
+              data-i18n="about_tech_subtitle"
+            >
+              Languages, frameworks, and tools I use to build modern
+              applications.
+            </p>
+
+            <div class="about-tech-groups">
+              <!-- Frontend & Design -->
+              <div class="about-tech-group">
+                <h4 class="about-tech-group-title">
+                  <span data-i18n="tech_cat_frontend">Frontend & Design</span>
+                  <div class="about-tech-group-line"></div>
+                </h4>
+                <div class="about-tech-grid">
+                  <div
+                    class="about-tech-item about-tech-item--figma"
+                    title="Figma"
+                  >
+                    <i
+                      class="devicon-figma-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--html"
+                    title="HTML5"
+                  >
+                    <i
+                      class="devicon-html5-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--css"
+                    title="CSS3"
+                  >
+                    <i
+                      class="devicon-css3-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--js"
+                    title="JavaScript"
+                  >
+                    <i
+                      class="devicon-javascript-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--ts"
+                    title="TypeScript"
+                  >
+                    <i
+                      class="devicon-typescript-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--react"
+                    title="React"
+                  >
+                    <i
+                      class="devicon-react-original"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--next"
+                    title="Next.js"
+                  >
+                    <i
+                      class="devicon-nextjs-plain"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Backend & Languages -->
+              <div class="about-tech-group">
+                <h4 class="about-tech-group-title">
+                  <span data-i18n="tech_cat_backend">Backend & Languages</span>
+                  <div class="about-tech-group-line"></div>
+                </h4>
+                <div class="about-tech-grid">
+                  <div
+                    class="about-tech-item about-tech-item--node"
+                    title="Node.js"
+                  >
+                    <i
+                      class="devicon-nodejs-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--express"
+                    title="Express"
+                  >
+                    <i
+                      class="devicon-express-original"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--java"
+                    title="Java"
+                  >
+                    <i
+                      class="devicon-java-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--spring"
+                    title="Spring Boot"
+                  >
+                    <i
+                      class="devicon-spring-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--csharp"
+                    title="C#"
+                  >
+                    <i
+                      class="devicon-csharp-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--python"
+                    title="Python"
+                  >
+                    <i
+                      class="devicon-python-plain"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Database & Storage -->
+              <div class="about-tech-group">
+                <h4 class="about-tech-group-title">
+                  <span data-i18n="tech_cat_database">Database & Storage</span>
+                  <div class="about-tech-group-line"></div>
+                </h4>
+                <div class="about-tech-grid">
+                  <div
+                    class="about-tech-item about-tech-item--mysql"
+                    title="MySQL"
+                  >
+                    <i
+                      class="devicon-mysql-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--postgres"
+                    title="PostgreSQL"
+                  >
+                    <i
+                      class="devicon-postgresql-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--mongo"
+                    title="MongoDB"
+                  >
+                    <i
+                      class="devicon-mongodb-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--redis"
+                    title="Redis"
+                  >
+                    <i
+                      class="devicon-redis-plain"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Infrastructure & DevOps -->
+              <div class="about-tech-group">
+                <h4 class="about-tech-group-title">
+                  <span data-i18n="tech_cat_infra"
+                    >Infrastructure & DevOps</span
+                  >
+                  <div class="about-tech-group-line"></div>
+                </h4>
+                <div class="about-tech-grid">
+                  <div
+                    class="about-tech-item about-tech-item--git"
+                    title="Git"
+                  >
+                    <i
+                      class="devicon-git-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--docker"
+                    title="Docker"
+                  >
+                    <i
+                      class="devicon-docker-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--rabbit"
+                    title="RabbitMQ"
+                  >
+                    <i
+                      class="devicon-rabbitmq-plain"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--aws"
+                    title="AWS"
+                  >
+                    <i
+                      class="devicon-amazonwebservices-plain-wordmark"
+                    ></i>
+                  </div>
+                  <div
+                    class="about-tech-item about-tech-item--vercel"
+                    title="Vercel"
+                  >
+                    <i
+                      class="devicon-vercel-original"
+                    ></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="app-section section-hidden contact-section">
+        <div class="contact-header animate-fade-in-up">
+          <h2 class="contact-title">
+            <span class="contact-title-slash">/</span>
+            <span data-i18n="contact_title">contacts</span>
+          </h2>
+          <div class="contact-title-underline"></div>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Form Card -->
+          <div class="contact-form-card animate-fade-in-left">
+            <h3 class="contact-subtitle">
+              <i class="fas fa-paper-plane contact-subtitle-icon"></i>
+              <span data-i18n="contact_form_title">Send me a message</span>
+            </h3>
+
+            <form
+              id="contact-form"
+              action="https://formsubmit.co/ajax/samuellopes.tech@gmail.com"
+              method="POST"
+              class="contact-form"
+            >
+              <!-- Hidden form config -->
+              <input type="hidden" name="_subject" value="Novo contato do Portfólio!" />
+              <input type="hidden" name="_captcha" value="false" />
+
+              <div class="contact-form-group">
+                <label for="name" class="contact-form-label" data-i18n="form_name">Name</label>
+                <input
+                  id="name"
+                  type="text"
+                  name="name"
+                  data-i18n-ph="form_name_placeholder"
+                  placeholder="Your name"
+                  required
+                  class="contact-input"
+                />
+              </div>
+
+              <div class="contact-form-group">
+                <label for="email" class="contact-form-label" data-i18n="form_email">Email</label>
+                <input
+                  id="email"
+                  type="email"
+                  name="email"
+                  data-i18n-ph="form_email_placeholder"
+                  placeholder="your@email.com"
+                  required
+                  class="contact-input"
+                />
+              </div>
+
+              <div class="contact-form-group">
+                <label for="phone" class="contact-form-label" data-i18n="form_phone">Phone</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  name="phone"
+                  data-i18n-ph="form_phone_placeholder"
+                  placeholder="(00) 00000-0000"
+                  class="contact-input"
+                />
+              </div>
+
+              <div class="contact-form-group">
+                <label for="message" class="contact-form-label" data-i18n="form_message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  data-i18n-ph="form_message_placeholder"
+                  placeholder="How can I help you?"
+                  required
+                  class="contact-input contact-textarea"
+                ></textarea>
+              </div>
+              
+              <button
+                type="submit"
+                id="submit-btn"
+                class="contact-submit"
+              >
+                <span class="whitespace-nowrap" data-i18n="btn_send">Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+
+              <!-- Form Feedback Messages -->
+              <div id="form-status" class="contact-status animate-fade-in">
+                <p id="status-message"></p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact Socials & Info -->
+          <div class="contact-info-col animate-fade-in-right">
+            <div class="space-y-12">
+              <div>
+                <h4 class="contact-info-title" data-i18n="contact_direct_title">
+                  Direct Contact
+                </h4>
+                <div class="contact-info-list" aria-label="Contact options">
+                    <a href="mailto:samuellopes.tech@gmail.com" class="contact-item group">
+                    <div class="contact-icon-wrapper">
+                      <i class="fas fa-envelope contact-icon"></i>
+                    </div>
+                    <div class="contact-content">
+                      <span class="contact-label" data-i18n="contact_email">Email</span>
+                      <span class="contact-value">samuellopes.tech@gmail.com</span>
+                    </div>
+                  </a>
+
+                  <!-- Phone Number Row (Telegram) -->
+                  <a href="https://t.me/+5588981338506" target="_blank" rel="noopener noreferrer" class="contact-item group">
+                    <div class="contact-icon-wrapper">
+                      <i class="fab fa-telegram-plane contact-icon"></i>
+                    </div>
+                    <div class="contact-content">
+                      <span class="contact-label" data-i18n="contact_phone">Phone</span>
+                      <span class="contact-value">+55 88 98133-8506</span>
+                    </div>
+                  </a>
+
+                  <!-- Location Row -->
+                  <div class="contact-item group cursor-default">
+                    <div class="contact-icon-wrapper">
+                      <i class="fas fa-map-marker-alt contact-icon"></i>
+                    </div>
+                    <div class="contact-content">
+                      <span class="contact-label" data-i18n="contact_location">Location</span>
+                      <span class="contact-value">Ceará, Brazil</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Navigation Dock (Upscaled Aesthetic) -->
+    <nav id="floating-dock" class="floating-dock dock-container">
+      <!-- Home -->
+      <a href="#home" class="dock-link" title="Home">
+        <i class="fas fa-home dock-icon"></i>
+        <span class="dock-label" data-i18n="nav_home">home</span>
+      </a>
+      <!-- Works -->
+      <a href="#works" class="dock-link" title="Works">
+        <i class="fas fa-briefcase dock-icon"></i>
+        <span class="dock-label" data-i18n="nav_works">works</span>
+      </a>
+      <!-- About -->
+      <a href="#about-me" class="dock-link" title="About Me">
+        <i class="fas fa-user dock-icon"></i>
+        <span class="dock-label" data-i18n="nav_about">about-me</span>
+      </a>
+      <!-- Contacts -->
+      <a href="#contacts" class="dock-link" title="Contacts">
+        <i class="fas fa-envelope dock-icon"></i>
+        <span class="dock-label" data-i18n="nav_contact">contacts</span>
+      </a>
+    </nav>
+
+    <!-- Image Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="Portfolio.closeLightbox()">
+      <button
+        class="lightbox-close"
+        onclick="Portfolio.closeLightbox()"
+        aria-label="Close Lightbox"
+      >
+        <i class="fas fa-times"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Expanded view" class="lightbox-img" />
+    </div>
+
+    <!-- Core Data & Logic -->
+    <script src="./js/translations.js"></script>
+    <script src="./script.js"></script>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <!-- Modal Backdrop -->
+      <div id="modal-backdrop" class="modal-backdrop"></div>
+
+      <!-- Modal Container -->
+      <div class="modal-container">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h2 id="modal-title" class="modal-title" data-i18n="proj1_title">
+            EcoRota
+          </h2>
+          <button id="modal-close" class="modal-close" aria-label="Close Modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <!-- Modal Body (Scrollable) -->
+        <div class="modal-body custom-scrollbar">
+          <div class="modal-body-content">
+            <!-- Image Gallery -->
+            <div class="modal-gallery">
+              <div class="modal-gallery-item">
+                <img
+                  src="./assets/Ecorota/home_search_neighborhoods.png"
+                  alt="EcoRota Home"
+                />
+              </div>
+              <div class="modal-gallery-item">
+                <img
+                  src="./assets/Ecorota/ecopoints_search_maps.png"
+                  alt="EcoRota Maps"
+                />
+              </div>
+              <div class="modal-gallery-item">
+                <img
+                  src="./assets/Ecorota/subscriber_issue_report.png"
+                  alt="EcoRota Report"
+                />
+              </div>
+              <div class="modal-gallery-item">
+                <img
+                  src="./assets/Ecorota/subscriber_modal.png"
+                  alt="EcoRota Features"
+                />
+              </div>
+            </div>
+
+            <!-- Project Details -->
+            <div class="modal-details-grid">
+              <!-- Left: Description -->
+              <div class="modal-content-main modal-section">
+                <div>
+                  <h3 class="modal-section-title">
+                    <i class="fas fa-info-circle"></i>
+                    <span data-i18n="modal_about_title">Sobre o Projeto</span>
+                  </h3>
+                  <div id="modal-description" class="modal-text">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+
+                <div>
+                  <h3 class="modal-section-title">
+                    <i class="fas fa-bullseye"></i>
+                    <span data-i18n="modal_features_title"
+                      >Principais Recursos</span
+                    >
+                  </h3>
+                  <ul id="modal-features" class="modal-features-list">
+                    <!-- Populated by JS -->
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Right: Specs & Stacks -->
+              <div class="modal-content-aside modal-section">
+                <div class="modal-stack-box">
+                  <h4 class="modal-stack-title">
+                    <i class="fas fa-code text-accent"></i>
+                    <span>Frontend (SPA)</span>
+                  </h4>
+                  <div id="modal-frontend-stack" class="modal-stack-tags">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+
+                <div class="modal-stack-box">
+                  <h4 class="modal-stack-title">
+                    <i class="fas fa-server text-accent"></i>
+                    <span>Backend (API RESTful)</span>
+                  </h4>
+                  <div id="modal-backend-stack" class="modal-stack-tags">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+
+                <a
+                  id="modal-github"
+                  href="#"
+                  target="_blank"
+                  class="modal-github-btn"
+                >
+                  <i class="fab fa-github"></i>
+                  <span data-i18n="modal_view_github"
+                    >Ver Código no GitHub</span
+                  >
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
